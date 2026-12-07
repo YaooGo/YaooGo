@@ -19,6 +19,14 @@ focus      Backend Services · Microservices · Storage & Network · Concurrency
 currently  Contributing to Go open-source projects & sharpening system design
 ```
 
+*The developer, and his supervisor.*
+
+<div align="center">
+
+<img src="assets/ascii-portrait.svg" alt="ASCII portrait: YaooGo and his cat supervisor" width="760" />
+
+</div>
+
 ---
 
 ## 🧠 About Me
