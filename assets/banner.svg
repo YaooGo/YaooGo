@@ -121,6 +121,6 @@
 
   <!-- name and tagline -->
   <text x="60" y="128" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="700" fill="#c0caf5">YaooGo</text>
-  <rect x="62" y="146" width="330" height="5" rx="2.5" fill="url(#accent)"/>
-  <text x="62" y="188" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#7dcfff">Go Backend · Distributed Systems · Open Source</text>
+  <rect x="62" y="146" width="380" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="62" y="188" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="23" fill="#7dcfff">High-Throughput Go · 100B+ ClickHouse · Agentic AI</text>
 </svg>

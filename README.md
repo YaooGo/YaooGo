@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="YaooGo: Go Backend Engineer, Open Source Contributor, Beijing" width="100%" />
+<img src="assets/banner.svg" alt="YaooGo: High-Throughput Go, 100B+ ClickHouse, Network Security DPI, Agentic AI, Beijing" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7AA2F7&center=true&width=560&lines=Go+Backend+Engineer;Distributed+Systems+%26+High-Concurrency+APIs;Clean+Code+%26+Pragmatic+Architecture;Open+Source+Contributor" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7AA2F7&center=true&width=600&lines=High-Throughput+Go+%26+PGO+Performance+Engineer;60Gbps+DPDK+%2F+Suricata+DPI+%26+100B%2B+ClickHouse;Air-Gapped+Agentic+AI+%26+Local+LLM+Engineering;Open+Source+Contributor" alt="Typing SVG" />
 
-**Beijing 🇨🇳 Go backend engineer building reliable server-side systems, clean interfaces, and practical open-source fixes.**
+**Beijing 🇨🇳 Go systems & AI engineer building 60Gbps line-rate DPI pipelines, 100B+ row ClickHouse security analytics, and air-gapped multi-agent tooling.**
 
 </div>
 
@@ -12,11 +12,13 @@
 $ whoami
 yaoogo
 $ yao --summary
-role       Go Backend Engineer
+role       Lead Go Systems Engineer · Network Security & Agentic AI
 location   Beijing, China
-code       Go · SQL · Shell · Python
-focus      Backend Services · Microservices · Storage & Network · Concurrency
-currently  Contributing to Go open-source projects & sharpening system design
+code       Go (PGO) · Python · Rust · TypeScript · Bash
+data       ClickHouse (100B+ rows) · Kafka · Redis · MySQL · Elasticsearch
+netsec     DPDK (rte_flow) · Suricata · gopacket · Isolation Forest · DPI
+ai         vLLM · Qwen-32B · PyTorch/BERT · MCP · Pi Agent · Multi-Agent
+currently  Scaling DPI & ClickHouse platforms, shipping air-gapped agents & Go OSS PRs
 ```
 
 *The developer, his supervisor, and the AI coding crew.*
@@ -31,11 +33,17 @@ currently  Contributing to Go open-source projects & sharpening system design
 
 ## 🧠 About Me
 
-- 🐹 **Go Backend Engineer** focused on reliable, maintainable server-side architecture and APIs
-- ⚡ Passionate about **concurrency, performance tuning, distributed storage, and network protocols**
-- 🌍 Open-source contributor in the Go ecosystem (**charmbracelet/crush**, **rclone**, **google/adk-go**)
-- 🧪 Believe in small, surgical fixes backed by solid regression tests and `-race`-clean code
-- 🎯 Current focus: building rock-solid Go backend services and landing meaningful upstream PRs
+- 🐹 **High-Throughput Go & PGO Tuning**: deep experience with Go concurrency, Profile-Guided Optimization (`PGO`), GC/CPU reduction under heavy load, and `govulncheck` CVE governance
+- 📡 **60Gbps Line-Rate Traffic & DPI**: architected 3-node `DPDK (rte_flow) + Suricata + Go` pipelines processing **60Gbps** (20Gbps/node zero-drop) and **10M raw 7-tuples/min**, plus `gopacket` tunnel decapsulation and anomaly detection
+- 📊 **100B+ Row Distributed ClickHouse**: hot/cold tiering, `SummingMergeTree`, Materialized Views, Projections, ClickHouse Keeper ops, and zero-downtime cross-version upgrades (`22.x → 26.x`)
+- 🤖 **Air-Gapped Agentic AI**: customized **Pi Coding Agent** for physically isolated networks wired to local **Qwen-32B (vLLM)** with offline Tool-Calling; built multi-agent workflows (**Claude Code / Codex / Antigravity / MCP**) and PyTorch **BERT** alert classifiers
+- 🛠️ **End-to-End Solo Ownership**: led multi-phase product lifecycles from architecture and full-stack delivery to air-gapped deployment on **openEuler / Kylin OS** with **VictoriaMetrics / Prometheus** observability
+- 🌍 **Open Source**: contributing surgical fixes and `-race`-clean regression tests to upstream Go projects (**charmbracelet/crush**, **rclone**, **google/adk-go**)
+
+## ⚡ Engineering Highlights
+
+- **60Gbps Full-Traffic Aggregation & 100B+ DPI Security Platform**: owned end-to-end architecture and evolution across 4 major releases; combined `DPDK + Suricata + Go/Kafka (PGO)` with distributed ClickHouse for sub-second queries over 100B+ historical records and 30% higher resource utilization after smooth `22.3 → 26.3` migration
+- **Air-Gapped Agentic Ops Platform**: stripped external dependencies from Pi Coding Agent, engineered offline tool-calling & context management against local `Qwen-32B` on `vLLM`, and applied multi-agent routing + BERT fine-tuning for automated security troubleshooting in isolated environments
 
 ## 🏆 Upstream Contributions
 
@@ -45,7 +53,7 @@ Pull requests submitted to open-source Go projects:
 
 ![Upstream PRs](https://img.shields.io/badge/Upstream_PRs-3-7aa2f7?style=for-the-badge)
 ![Merged PRs](https://img.shields.io/badge/Merged-1-9ece6a?style=for-the-badge)
-![Primary Lang](https://img.shields.io/badge/Go-Backend-bb9af7?style=for-the-badge)
+![Primary Lang](https://img.shields.io/badge/Go-Systems_%26_AI-bb9af7?style=for-the-badge)
 
 </div>
 
@@ -59,29 +67,45 @@ Pull requests submitted to open-source Go projects:
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages & Frameworks
+### 💻 Languages & Core
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=go&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=google&logoColor=white)
-![Protobuf](https://img.shields.io/badge/Protobuf-4285F4?style=for-the-badge)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-### 🗄️ Data & Messaging
+### 🗄️ Big Data & Storage
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![etcd](https://img.shields.io/badge/etcd-419EDA?style=for-the-badge&logo=etcd&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
-### ☁️ Infrastructure & Tools
+### 📡 Networking, Security & Observability
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![DPDK](https://img.shields.io/badge/DPDK-0071C5?style=for-the-badge)
+![Suricata](https://img.shields.io/badge/Suricata_DPI-E84C22?style=for-the-badge)
+![gopacket](https://img.shields.io/badge/gopacket-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![VictoriaMetrics](https://img.shields.io/badge/VictoriaMetrics-621773?style=for-the-badge)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_%2F_openEuler-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### 🤖 AI & Agentic Systems
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![vLLM](https://img.shields.io/badge/vLLM-7aa2f7?style=for-the-badge)
+![Qwen-32B](https://img.shields.io/badge/Qwen--32B-6C5CE7?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Multi-Agent](https://img.shields.io/badge/Multi--Agent-bb9af7?style=for-the-badge)
+
+### ☁️ Infra & Delivery
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Air-Gapped Ops](https://img.shields.io/badge/Air--Gapped_Ops-414868?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
@@ -89,14 +113,15 @@ Pull requests submitted to open-source Go projects:
 
 ## 🔭 Currently Working On
 
-- Building reliable, high-concurrency backend services in Go
-- Fixing real-world bugs in Go open-source projects with thorough regression tests
-- Exploring Go runtime internals, distributed storage, and AI agent tooling
+- Next-gen architecture for 60Gbps+ DPI traffic analysis & distributed ClickHouse pipelines
+- Offline / air-gapped agentic workflows powered by local LLMs (`Qwen-32B` + `vLLM` + `MCP`)
+- Contributing clean bug fixes and regression tests to open-source Go projects
 
 ## 🤝 Open To Collaborate On
 
-- Go backend services, CLI tools, and developer infrastructure
-- Open-source Go projects that need bug fixes, tests, or protocol improvements
+- High-performance Go systems, packet/protocol tooling, and ClickHouse analytics
+- Practical AI coding agents, MCP servers, and offline LLM engineering
+- Open-source Go projects that need bug fixes, performance tuning, or test coverage
 
 ---
 
