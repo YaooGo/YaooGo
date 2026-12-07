@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="YaooGo: Go Backend Engineer, Open Source Contributor, Beijing">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0b192c" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ADD8" />
+      <stop offset="50%" stop-color="#58A6FF" />
+      <stop offset="100%" stop-color="#9ECE6A" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="82%" cy="30%" r="42%">
+      <stop offset="0%" stop-color="#00ADD8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00ADD8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="38%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="260" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="260" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="260" rx="16" fill="url(#glow1)" />
+  <rect width="1200" height="260" rx="16" fill="url(#glow2)" />
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Top Accent Line -->
+  <rect x="48" y="34" width="1104" height="3" rx="1.5" fill="url(#accent)" opacity="0.9" />
+
+  <!-- Left Content -->
+  <text x="56" y="84" fill="#00ADD8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1.5">
+    $ go run ./cmd/profile --user=YaooGo
+  </text>
+
+  <text x="56" y="148" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.5">
+    YaooGo
+  </text>
+
+  <text x="56" y="190" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500">
+    Go Backend Engineer · Distributed Systems · Open Source Contributor
+  </text>
+
+  <!-- Bottom Pills -->
+  <g transform="translate(56, 208)">
+    <rect x="0" y="0" width="118" height="28" rx="14" fill="#161b22" stroke="#00ADD8" stroke-opacity="0.6" />
+    <circle cx="16" cy="14" r="4" fill="#00ADD8" />
+    <text x="28" y="19" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Golang</text>
+
+    <rect x="130" y="0" width="144" height="28" rx="14" fill="#161b22" stroke="#58A6FF" stroke-opacity="0.6" />
+    <circle cx="146" cy="14" r="4" fill="#58A6FF" />
+    <text x="158" y="19" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Backend</text>
+
+    <rect x="286" y="0" width="150" height="28" rx="14" fill="#161b22" stroke="#9ECE6A" stroke-opacity="0.6" />
+    <circle cx="302" cy="14" r="4" fill="#9ECE6A" />
+    <text x="314" y="19" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Beijing, CN</text>
+  </g>
+
+  <!-- Right Minimal Code Card -->
+  <g transform="translate(835, 62)">
+    <rect x="0" y="0" width="312" height="162" rx="12" fill="#0d1117" fill-opacity="0.88" stroke="#30363d" stroke-width="1.2" />
+    <circle cx="20" cy="18" r="5" fill="#ff5f56" />
+    <circle cx="36" cy="18" r="5" fill="#ffbd2e" />
+    <circle cx="52" cy="18" r="5" fill="#27c93f" />
+    <text x="242" y="22" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">main.go</text>
+    <line x1="0" y1="34" x2="312" y2="34" stroke="#21262d" stroke-width="1" />
+
+    <text x="18" y="58" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">package <tspan fill="#79c0ff">main</tspan></text>
+    <text x="18" y="84" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">type <tspan fill="#ffa657">Engineer</tspan> <tspan fill="#ff7b72">struct</tspan> <tspan fill="#c9d1d9">{</tspan></text>
+    <text x="34" y="106" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Lang   <tspan fill="#a5d6ff">string</tspan> <tspan fill="#8b949e">// "Go"</tspan></text>
+    <text x="34" y="126" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Focus  <tspan fill="#a5d6ff">string</tspan> <tspan fill="#8b949e">// "Backend"</tspan></text>
+    <text x="34" y="146" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Status <tspan fill="#a5d6ff">string</tspan> <tspan fill="#9ece6a">// "Shipping"</tspan></text>
+  </g>
+</svg>
