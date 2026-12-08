@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="196" viewBox="0 0 800 196" role="img" aria-label="YaooGo Services: upstream Go contributions running as services">
-  <rect width="800" height="196" rx="10" fill="#16161e" stroke="#292e42" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="264" viewBox="0 0 800 264" role="img" aria-label="YaooGo Services: upstream Go contributions running as services">
+  <rect width="800" height="264" rx="10" fill="#16161e" stroke="#292e42" stroke-width="1"/>
   <!-- terminal header bar -->
   <rect width="800" height="32" rx="10" fill="#1f2335"/>
   <rect y="20" width="800" height="12" fill="#1f2335"/>
@@ -10,7 +10,7 @@
 
   <!-- table header -->
   <text x="28" y="60" fill="#565f89" font-size="11.5" font-weight="bold" font-family="ui-monospace, Menlo, Consolas, monospace">SERVICE / UPSTREAM</text>
-  <text x="280" y="60" fill="#565f89" font-size="11.5" font-weight="bold" font-family="ui-monospace, Menlo, Consolas, monospace">PR</text>
+  <text x="290" y="60" fill="#565f89" font-size="11.5" font-weight="bold" font-family="ui-monospace, Menlo, Consolas, monospace">PR</text>
   <text x="380" y="60" fill="#565f89" font-size="11.5" font-weight="bold" font-family="ui-monospace, Menlo, Consolas, monospace">FOCUS</text>
   <text x="665" y="60" fill="#565f89" font-size="11.5" font-weight="bold" font-family="ui-monospace, Menlo, Consolas, monospace">STATUS</text>
   <line x1="24" y1="70" x2="776" y2="70" stroke="#292e42" stroke-width="1"/>
@@ -18,24 +18,40 @@
   <!-- row 1 -->
   <circle cx="34" cy="96" r="4.5" fill="#9ece6a"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/></circle>
   <text x="50" y="100" fill="#c0caf5" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">charmbracelet/crush</text>
-  <text x="280" y="100" fill="#7dcfff" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">#4454</text>
+  <text x="290" y="100" fill="#7dcfff" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">#4454</text>
   <text x="380" y="100" fill="#a9b1d6" font-size="12.5" font-family="ui-monospace, Menlo, Consolas, monospace">CLI / Agent Tooling (Go)</text>
   <rect x="662" y="84" width="96" height="22" rx="4" fill="#1e2d24" stroke="#9ece6a" stroke-opacity="0.6"/>
   <text x="710" y="99" fill="#9ece6a" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">MERGED</text>
 
   <!-- row 2 -->
-  <circle cx="34" cy="130" r="4.5" fill="#7aa2f7"><animate attributeName="opacity" values="1;0.35;1" dur="2.8s" begin="0.4s" repeatCount="indefinite"/></circle>
-  <text x="50" y="134" fill="#c0caf5" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">rclone/rclone</text>
-  <text x="280" y="134" fill="#7dcfff" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">#10551</text>
-  <text x="380" y="134" fill="#a9b1d6" font-size="12.5" font-family="ui-monospace, Menlo, Consolas, monospace">WebDAV X-OC-MTime ETag Fix</text>
-  <rect x="662" y="118" width="96" height="22" rx="4" fill="#1b2438" stroke="#7aa2f7" stroke-opacity="0.6"/>
-  <text x="710" y="133" fill="#7aa2f7" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">IN REVIEW</text>
+  <circle cx="34" cy="130" r="4.5" fill="#bb9af7"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <text x="50" y="134" fill="#c0caf5" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">VictoriaMetrics</text>
+  <text x="290" y="134" fill="#7dcfff" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">#12130</text>
+  <text x="380" y="134" fill="#a9b1d6" font-size="12.5" font-family="ui-monospace, Menlo, Consolas, monospace">PromQL Counter-Reset Isolation</text>
+  <rect x="662" y="118" width="96" height="22" rx="4" fill="#271e38" stroke="#bb9af7" stroke-opacity="0.6"/>
+  <text x="710" y="133" fill="#bb9af7" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">IN REVIEW</text>
 
   <!-- row 3 -->
-  <circle cx="34" cy="164" r="4.5" fill="#bb9af7"><animate attributeName="opacity" values="1;0.35;1" dur="3.1s" begin="0.9s" repeatCount="indefinite"/></circle>
-  <text x="50" y="168" fill="#c0caf5" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">google/adk-go</text>
-  <text x="280" y="168" fill="#7dcfff" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">#2597</text>
-  <text x="380" y="168" fill="#a9b1d6" font-size="12.5" font-family="ui-monospace, Menlo, Consolas, monospace">Agent Dev Kit (Go SDK)</text>
-  <rect x="662" y="152" width="96" height="22" rx="4" fill="#271e38" stroke="#bb9af7" stroke-opacity="0.6"/>
-  <text x="710" y="167" fill="#bb9af7" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">IN REVIEW</text>
+  <circle cx="34" cy="164" r="4.5" fill="#e0af68"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <text x="50" y="168" fill="#c0caf5" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">ClickHouse/clickhouse-go</text>
+  <text x="290" y="168" fill="#7dcfff" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">#2272</text>
+  <text x="380" y="168" fill="#a9b1d6" font-size="12.5" font-family="ui-monospace, Menlo, Consolas, monospace">JSON Column Type Parser Fix</text>
+  <rect x="662" y="152" width="96" height="22" rx="4" fill="#2d2618" stroke="#e0af68" stroke-opacity="0.6"/>
+  <text x="710" y="167" fill="#e0af68" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">IN REVIEW</text>
+
+  <!-- row 4 -->
+  <circle cx="34" cy="198" r="4.5" fill="#7aa2f7"><animate attributeName="opacity" values="1;0.35;1" dur="2.8s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <text x="50" y="202" fill="#c0caf5" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">rclone/rclone</text>
+  <text x="290" y="202" fill="#7dcfff" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">#10551</text>
+  <text x="380" y="202" fill="#a9b1d6" font-size="12.5" font-family="ui-monospace, Menlo, Consolas, monospace">WebDAV X-OC-MTime ETag Fix</text>
+  <rect x="662" y="186" width="96" height="22" rx="4" fill="#1b2438" stroke="#7aa2f7" stroke-opacity="0.6"/>
+  <text x="710" y="201" fill="#7aa2f7" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">IN REVIEW</text>
+
+  <!-- row 5 -->
+  <circle cx="34" cy="232" r="4.5" fill="#7dcfff"><animate attributeName="opacity" values="1;0.35;1" dur="3.1s" begin="1.0s" repeatCount="indefinite"/></circle>
+  <text x="50" y="236" fill="#c0caf5" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">google/adk-go</text>
+  <text x="290" y="236" fill="#7dcfff" font-size="13" font-family="ui-monospace, Menlo, Consolas, monospace">#2597</text>
+  <text x="380" y="236" fill="#a9b1d6" font-size="12.5" font-family="ui-monospace, Menlo, Consolas, monospace">Agent Dev Kit (Go SDK)</text>
+  <rect x="662" y="220" width="96" height="22" rx="4" fill="#182b33" stroke="#7dcfff" stroke-opacity="0.6"/>
+  <text x="710" y="235" fill="#7dcfff" font-size="11.5" font-weight="bold" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">IN REVIEW</text>
 </svg>

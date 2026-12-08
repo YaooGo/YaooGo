@@ -38,7 +38,7 @@ currently  Scaling DPI & ClickHouse platforms, shipping air-gapped agents & Go O
 - 📊 **100B+ Row Distributed ClickHouse**: hot/cold tiering, `SummingMergeTree`, Materialized Views, Projections, ClickHouse Keeper ops, and zero-downtime cross-version upgrades (`22.x → 26.x`)
 - 🤖 **Air-Gapped Agentic AI**: customized **Pi Coding Agent** for physically isolated networks wired to local **Qwen-32B (vLLM)** with offline Tool-Calling; built multi-agent workflows (**Claude Code / Codex / Antigravity / MCP**) and PyTorch **BERT** alert classifiers
 - 🛠️ **End-to-End Solo Ownership**: led multi-phase product lifecycles from architecture and full-stack delivery to air-gapped deployment on **openEuler / Kylin OS** with **VictoriaMetrics / Prometheus** observability
-- 🌍 **Open Source**: contributing surgical fixes and `-race`-clean regression tests to upstream Go projects (**charmbracelet/crush**, **rclone**, **google/adk-go**)
+- 🌍 **Open Source**: contributing surgical fixes and `-race`-clean regression tests to upstream Go projects (**VictoriaMetrics**, **ClickHouse/clickhouse-go**, **rclone**, **charmbracelet/crush**, **google/adk-go**)
 
 ## ⚡ Engineering Highlights
 
@@ -51,7 +51,7 @@ Pull requests submitted to open-source Go projects:
 
 <div align="center">
 
-![Upstream PRs](https://img.shields.io/badge/Upstream_PRs-3-7aa2f7?style=for-the-badge)
+![Upstream PRs](https://img.shields.io/badge/Upstream_PRs-5-7aa2f7?style=for-the-badge)
 ![Merged PRs](https://img.shields.io/badge/Merged-1-9ece6a?style=for-the-badge)
 ![Primary Lang](https://img.shields.io/badge/Go-Systems_%26_AI-bb9af7?style=for-the-badge)
 
@@ -60,6 +60,8 @@ Pull requests submitted to open-source Go projects:
 | Project | Status | Pull Requests |
 | --- | --- | --- |
 | [![charmbracelet/crush](https://img.shields.io/badge/charmbracelet%2Fcrush-1_merged-9ece6a?style=flat-square&logo=go&logoColor=white)](https://github.com/charmbracelet/crush) | Merged | [#4454](https://github.com/charmbracelet/crush/pull/4454) |
+| [![VictoriaMetrics](https://img.shields.io/badge/VictoriaMetrics-1_open-621773?style=flat-square&logo=prometheus&logoColor=white)](https://github.com/VictoriaMetrics/VictoriaMetrics) | In Review | [#12130](https://github.com/VictoriaMetrics/VictoriaMetrics/pull/12130) |
+| [![ClickHouse/clickhouse-go](https://img.shields.io/badge/ClickHouse%2Fclickhouse--go-1_open-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)](https://github.com/ClickHouse/clickhouse-go) | In Review | [#2272](https://github.com/ClickHouse/clickhouse-go/pull/2272) |
 | [![rclone/rclone](https://img.shields.io/badge/rclone%2Frclone-1_open-3ABBF0?style=flat-square&logo=rclone&logoColor=white)](https://github.com/rclone/rclone) | In Review | [#10551](https://github.com/rclone/rclone/pull/10551) |
 | [![google/adk-go](https://img.shields.io/badge/google%2Fadk--go-1_open-58A6FF?style=flat-square&logo=google&logoColor=white)](https://github.com/google/adk-go) | In Review | [#2597](https://github.com/google/adk-go/pull/2597) |
 
