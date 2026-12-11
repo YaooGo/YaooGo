@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="YaooGo: High-Throughput Go, 100B+ ClickHouse, Network Security DPI, Agentic AI, Beijing" width="100%" />
+<img src="assets/banner.svg" alt="YaooGo: High-Throughput Go, 100B+ ClickHouse, Network Security DPI, Agentic AI" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7AA2F7&center=true&width=600&lines=High-Throughput+Go+%26+PGO+Performance+Engineer;60Gbps+DPDK+%2F+Suricata+DPI+%26+100B%2B+ClickHouse;Air-Gapped+Agentic+AI+%26+Local+LLM+Engineering;Open+Source+Contributor" alt="Typing SVG" />
 
-**Beijing 🇨🇳 Go systems & AI engineer building 60Gbps line-rate DPI pipelines, 100B+ row ClickHouse security analytics, and air-gapped multi-agent tooling.**
+**Go systems & AI engineer building 60Gbps line-rate DPI pipelines, 100B+ row ClickHouse security analytics, and air-gapped multi-agent tooling.**
 
 </div>
 
@@ -13,7 +13,6 @@ $ whoami
 yaoogo
 $ yao --summary
 role       Lead Go Systems Engineer · Network Security & Agentic AI
-location   Beijing, China
 code       Go (PGO) · Python · Rust · TypeScript · Bash
 data       ClickHouse (100B+ rows) · Kafka · Redis · MySQL · Elasticsearch
 netsec     DPDK (rte_flow) · Suricata · gopacket · Isolation Forest · DPI
@@ -138,7 +137,7 @@ Pull requests submitted to open-source Go projects:
 
 <div align="center">
 
-<img src="assets/scoreboard.svg" alt="High Score: merged, open PRs, projects, main lang, timezone" />
+<img src="assets/scoreboard.svg" alt="High Score: merged, open PRs, projects, main lang, throughput" />
 
 </div>
 
