@@ -20,11 +20,11 @@ ai         vLLM · Qwen-32B · PyTorch/BERT · MCP · Pi Agent · Multi-Agent
 currently  Scaling DPI & ClickHouse platforms, shipping air-gapped agents & Go OSS PRs
 ```
 
-*The developer, his supervisor, and the AI coding crew.*
+*Words of wisdom from the supervisor.*
 
 <div align="center">
 
-<img src="assets/ascii-portrait.svg" alt="ASCII portrait: YaooGo with his cat supervisor and AI coding crew (Claude Code, Codex, Antigravity)" width="680" />
+<img src="assets/ascii-portrait.svg" alt="Genius is 1% inspiration and 99% tokens — The Supervisor (ASCII cat portrait)" width="720" />
 
 </div>
 
